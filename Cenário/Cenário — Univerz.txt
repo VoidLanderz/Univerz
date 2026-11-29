@@ -1,0 +1,11 @@
+Cenário — Univerz
+
+O **Univerz** é um projeto de sistema desenvolvido com o objetivo de centralizar, organizar e documentar informações sobre universos fictícios.
+
+Durante a criação de um universo, é comum que informações sobre personagens, locais, espécies, organizações, acontecimentos e outros conceitos fiquem espalhadas em diferentes arquivos e plataformas. Essa fragmentação dificulta a consulta, a manutenção e o acompanhamento do desenvolvimento dessas informações.
+
+Para solucionar esse problema, propõe-se o desenvolvimento de um banco de dados capaz de armazenar e relacionar os elementos que compõem um universo fictício, permitindo que seus autores organizem suas criações de maneira estruturada.
+
+O sistema contará com categorias para classificar os elementos, aspectos para organizar suas documentações e status para acompanhar o estágio de desenvolvimento de cada conteúdo. Também permitirá registrar contas responsáveis pelas publicações, identificar os autores envolvidos e distinguir autores principais de colaboradores.
+
+Dessa forma, o Univerz pretende oferecer uma estrutura centralizada para a documentação e o gerenciamento de universos fictícios, facilitando a organização, a consulta e a expansão de seus conteúdos.
